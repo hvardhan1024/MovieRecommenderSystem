@@ -176,4 +176,4 @@ The sentiment analysis component classifies IMDb reviews as positive or negative
 - Implement caching for API responses to improve performance.
 - Expand the dataset to include more recent movies and additional metadata.
 
-This project demonstrates a practical application of machine learning, web development, and API integration, making it a valuable tool for showcasing skills in data science and full-stack development.
+This project demonstrates a practical application of machine learning, web development, and API integration, making it a valuable tool for showcasing skills in data science and full-stack development.# MovieRecommenderSystem
