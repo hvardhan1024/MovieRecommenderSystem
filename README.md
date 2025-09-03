@@ -74,18 +74,14 @@ The following diagram illustrates the high-level architecture of the movie recom
 
 ```mermaid
 graph TD
-    A[User Input] -->|Movie Title| B[Flask Backend]
-    B -->|Fetch Suggestions| C[Autocomplete.js]
-    C -->|Display Suggestions| D[Frontend: home.html]
-    B -->|Search Movie| E[TMDB API]
-    E -->|Movie Details| B
-    B -->|Get Recommendations| F[Cosine Similarity Model]
-    F -->|Use main_data.csv| G[Dataset]
-    B -->|Scrape Reviews| H[IMDb via BeautifulSoup]
-    H -->|Reviews| I[NLP Model: nlp_model.pkl]
-    I -->|Sentiment Analysis| B
-    B -->|Render Results| J[Frontend: recommend.html]
-    J -->|Display| K[User]
+    A[User] -->|Enters Movie Title| B[Frontend]
+    B -->|Sends Request| C[Flask Backend]
+    C -->|Fetches Movie Data| D[TMDB API]
+    C -->|Generates Recommendations| E[Cosine Similarity]
+    E -->|Uses| F[Dataset: main_data.csv]
+    C -->|Scrapes Reviews| G[IMDb]
+    G -->|Analyzes Sentiment| H[NLP Model]
+    C -->|Displays Results| B
 ```
 
 ### Workflow
